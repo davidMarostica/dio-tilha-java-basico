@@ -1,0 +1,44 @@
+# Arquivos compilados
+*.class
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+*.temp
+
+# Diretórios de build
+target/
+build/
+out/
+
+# Maven
+*.md.log
+
+# Gradle
+.gradle/
+!build/cache/
+
+# Arquivos de pacotes
+*.jar
+*.war
+*.ear
+*.zip
+
+# IDEs
+# Eclipse
+.project
+.classpath
+.settings/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+.vscode/settings.json
